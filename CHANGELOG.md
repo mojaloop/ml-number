@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [11.4.7](https://github.com/mojaloop/ml-number/compare/v11.4.6...v11.4.7) (2026-12-02)
+
 ### [11.4.6](https://github.com/mojaloop/ml-number/compare/v11.4.5...v11.4.6) (2026-10-05)
 
 
